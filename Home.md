@@ -9,3 +9,4 @@ Manifest shows every Docker container across your Portainer environments and whe
 - [Updating Containers](Updating-Containers): the Update button
 - [How Update Status Works](How-Update-Status-Works)
 - [Development](Development): tests and running from source
+- [Releasing](Releasing): how to publish a new version (maintainers)
